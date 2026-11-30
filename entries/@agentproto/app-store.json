@@ -4,13 +4,13 @@
   "description": "Browse, install and update agentproto apps. Projects the daemon's catalog and installed app registry into one storefront (featured shelf, category filters, detail pages, install drawer, update badges) and dispatches the existing app_catalog / app_list / app_updates / app_install / app_resync / app_uninstall / app_ui_app verbs and its own app_store.scaffold tool. Installs keep the existing preview-then-confirm step (source URL, pinned digest or commit, and whether a build command runs) before any write. My apps opens a read-only Details page that reads the full app record and, through its own app_store.inspect tool, the files of an installed folder.",
   "source": {
     "kind": "agentapp",
-    "url": "https://github.com/agentproto/apps/releases/download/app-store%400.3.4/app-store-0.3.4.agentapp",
-    "sha256": "eda17837538ed3d06d839181ad2c657430c965209e265fe37a46ae50df37d764",
-    "version": "0.3.4",
-    "size": 56151
+    "url": "https://github.com/agentproto/apps/releases/download/app-store%400.3.5/app-store-0.3.5.agentapp",
+    "sha256": "683595987841d9dd93e5c585aae40a575cc8da8b11337e23a0eb1e56540bf9f4",
+    "version": "0.3.5",
+    "size": 53832
   },
-  "icon": "https://raw.githubusercontent.com/agentproto/apps/main/media/@agentproto/app-store/0.3.4/icon.svg",
-  "version": "0.3.4",
+  "icon": "https://raw.githubusercontent.com/agentproto/apps/main/media/@agentproto/app-store/0.3.5/icon.svg",
+  "version": "0.3.5",
   "tier": "bundle",
   "publisher": "agentproto",
   "publisherUrl": "https://agentproto.sh",
