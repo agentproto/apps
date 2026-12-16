@@ -11,6 +11,7 @@
   },
   "icon": "https://raw.githubusercontent.com/agentproto/apps/main/media/@agentproto/session-chat/0.1.28/icon.svg",
   "version": "0.1.28",
+  "featured": true,
   "tier": "bundle",
   "publisher": "agentproto",
   "publisherUrl": "https://agentproto.sh",
