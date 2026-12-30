@@ -4,13 +4,13 @@
   "description": "Browse, install and update agentproto apps: preview what will change before anything is installed.",
   "source": {
     "kind": "agentapp",
-    "url": "https://github.com/agentproto/apps/releases/download/app-store%400.3.6/app-store-0.3.6.agentapp",
-    "sha256": "bf1d60e9d47a237eee8bd4dac65de6982b51d42e10bb961935d00b2de2e34686",
-    "version": "0.3.6",
-    "size": 67922
+    "url": "https://github.com/agentproto/apps/releases/download/app-store%400.3.7/app-store-0.3.7.agentapp",
+    "sha256": "73366496d519d33f7cfe34b270e5929e66fc15a1d6a380b578239ea8cf30ebe7",
+    "version": "0.3.7",
+    "size": 67603
   },
-  "icon": "https://raw.githubusercontent.com/agentproto/apps/main/media/@agentproto/app-store/0.3.6/icon.svg",
-  "version": "0.3.6",
+  "icon": "https://raw.githubusercontent.com/agentproto/apps/main/media/@agentproto/app-store/0.3.7/icon.svg",
+  "version": "0.3.7",
   "tier": "bundle",
   "publisher": "agentproto",
   "publisherUrl": "https://agentproto.sh",
