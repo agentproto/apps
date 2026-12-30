@@ -1,7 +1,7 @@
 {
   "appId": "@agentik/youtube-transcriber",
   "name": "YouTube Transcription",
-  "description": "Transcribe a YouTube link or a local audio/video file with no key: the speech model runs on your computer (downloaded once, about 640 MB), nothing is uploaded. Needs ffmpeg installed on the computer, about 2 GB of free memory and agentproto CLI 2.2.0 or newer (1.31 fails on the screen's upload). Without an agent set up, only the transcription is made (no AI cleanup). AssemblyAI (speaker labels) is an option when you set a key. Then LLM cleanup. Handles long videos by chunking and parallel cleanup agents. Optionally splits by conference sessions when an agenda is provided, and exports to PDF.",
+  "description": "Turn a YouTube link or an audio or video file on your computer into a clean, chaptered transcript, with no account or API key.",
   "source": {
     "kind": "agentapp",
     "url": "https://github.com/agentproto/apps/releases/download/youtube-transcriber%400.1.0/youtube-transcriber-0.1.0.agentapp",
